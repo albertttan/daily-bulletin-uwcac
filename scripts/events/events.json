@@ -5381,5 +5381,66 @@
             "where": "Tythe Barn"
         }
     ],
-    "2026-11-29": []
+    "2026-11-29": [],
+    "2026-11-30": [
+        {
+            "when": "14:00\u201314:30",
+            "what": "Tutorial",
+            "where": "Tutor Rooms"
+        }
+    ],
+    "2026-12-01": [],
+    "2026-12-02": [],
+    "2026-12-03": [],
+    "2026-12-04": [
+        {
+            "when": "18:00\u201322:00",
+            "what": "House Christmas Parties",
+            "where": NaN
+        }
+    ],
+    "2026-12-05": [
+        {
+            "when": "08:00\u2013 9:00",
+            "what": "Breakfast Delivered to Houses",
+            "where": "Houses"
+        },
+        {
+            "when": "10:00\u201316:00",
+            "what": "Christmas Fayre",
+            "where": "Castle"
+        },
+        {
+            "when": "12:00\u201313:00",
+            "what": "Takeaway Lunch",
+            "where": "Servery"
+        },
+        {
+            "when": "17:30\u201319:00",
+            "what": "Takeaway Dinner",
+            "where": "Servery"
+        }
+    ],
+    "2026-12-06": [
+        {
+            "when": "08:00\u2013 9:00",
+            "what": "Breakfast Delivered to Houses",
+            "where": "Houses"
+        },
+        {
+            "when": "10:00\u201316:00",
+            "what": "Christmas Fayre",
+            "where": "Castle"
+        },
+        {
+            "when": "12:00\u201313:00",
+            "what": "Takeaway Lunch",
+            "where": "Servery"
+        },
+        {
+            "when": "18:00\u201319:00",
+            "what": "Dinner in Dining Hall",
+            "where": "Dining Hall"
+        }
+    ]
 }
