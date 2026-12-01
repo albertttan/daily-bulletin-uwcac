@@ -42,7 +42,7 @@ def retrieve_history(date_iso):
             if link["href"][:6] == "/wiki/":
                 link["href"] = "https://en.wikipedia.org" + link["href"]
             else:
-                link["href"] = "https:" + link["href"]
+                link["href"] = link["href"]
         for italics in element.find_all("i"):
             if italics.text.startswith("("):
                 italics.decompose()
