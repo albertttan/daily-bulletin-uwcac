@@ -78,6 +78,7 @@ def google_credentials():
     
     return creds
 
+
 def retrieve_news_bbc():
 
     # Retrieve RSS feed
@@ -110,37 +111,40 @@ def retrieve_news_bbc():
     output.append(False)
     return output
 
-# def retrieve_news_ap():
 
-#     # Retrieve page
-#     url = "https://apnews.com/world-news"
-#     headers = {
-#         'User-Agent': 'DailyBulletinUWCAC/1.0 (https://albertttan.github.io/daily-bulletin-uwcac/) python-requests/2.31.0'
-#     }
-#     soup = BeautifulSoup(requests.get(url, timeout=10).text, "html.parser")
-#     output = []
-#     print(soup)
+'''
+def retrieve_news_ap():
 
-#     # Locate headings
-#     for element in soup.find_all("div", class_="PagePromo-content"):
-#         heading = element.find("h3")
-#         if heading and heading.find("a"):
-#             output.append(heading.find("a"))
+    # Retrieve page
+        url = "https://apnews.com/world-news"
+        headers = {
+            'User-Agent': 'DailyBulletinUWCAC/1.0 (https://albertttan.github.io/daily-bulletin-uwcac/) python-requests/2.31.0'
+        }
+        soup = BeautifulSoup(requests.get(url, timeout=10).text, "html.parser")
+        output = []
+        print(soup)
+
+    # Locate headings
+        for element in soup.find_all("div", class_="PagePromo-content"):
+            heading = element.find("h3")
+            if heading and heading.find("a"):
+                output.append(heading.find("a"))
     
-#     # Clean results
-#     for element in output:
-#         del element["class"]
-#         element.find("span").unwrap()
+        # Clean results
+            for element in output:
+                del element["class"]
+                element.find("span").unwrap()
 
-#     sentiment_classifier = pipeline("sentiment-analysis", model="cardiffnlp/twitter-roberta-base-sentiment-latest")
+    sentiment_classifier = pipeline("sentiment-analysis", model="cardiffnlp/twitter-roberta-base-sentiment-latest")
 
-#     def get_sentiment_score(tag):
-#         result = sentiment_classifier(tag.text)[0]
-#         return result['score'] if result['label'] == 'positive' else -result['score']
+    def get_sentiment_score(tag):
+            result = sentiment_classifier(tag.text)[0]
+            return result['score'] if result['label'] == 'positive' else -result['score']
 
-#     output = sorted(output, key=get_sentiment_score, reverse=True)
-#     output.append(False)
-#     return output
+    output = sorted(output, key=get_sentiment_score, reverse=True)
+        output.append(False)
+        return output
+'''
 
 
 def retrieve_news(document_id="1ChvbzaBUOMUft4mUmKghzQpI_VnBbOUsBHGxbfyed4w"):
@@ -173,4 +177,4 @@ def retrieve_news(document_id="1ChvbzaBUOMUft4mUmKghzQpI_VnBbOUsBHGxbfyed4w"):
     output.append(current_timestamp)
     return output
 
-# retrieve_news()
+retrieve_news()
