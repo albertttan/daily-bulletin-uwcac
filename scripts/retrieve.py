@@ -177,4 +177,4 @@ def retrieve_news(document_id="1ChvbzaBUOMUft4mUmKghzQpI_VnBbOUsBHGxbfyed4w"):
     output.append(current_timestamp)
     return output
 
-retrieve_news()
+#retrieve_news()
