@@ -5442,5 +5442,40 @@
             "what": "Dinner in Dining Hall",
             "where": "Dining Hall"
         }
+    ],
+    "2026-12-07": [
+        {
+            "when": "12:00\u201313.30",
+            "what": "Christmas Lunch",
+            "where": "Dining Hall"
+        }
+    ],
+    "2026-12-08": [],
+    "2026-12-09": [],
+    "2026-12-10": [
+        {
+            "when": "14:00\u201316:00",
+            "what": "House Clear up",
+            "where": "Houses"
+        }
+    ],
+    "2026-12-11": [
+        {
+            "when": "17:30\u201318:30",
+            "what": "Dinner",
+            "where": NaN
+        },
+        {
+            "when": "22:00\u201300:00",
+            "what": "Bus to Heathrow",
+            "where": "Outer Arch"
+        }
+    ],
+    "2026-12-12": [
+        {
+            "when": "06:45\u2013 7:00",
+            "what": "Bus to Heathrow",
+            "where": "Outer Arch"
+        }
     ]
 }
