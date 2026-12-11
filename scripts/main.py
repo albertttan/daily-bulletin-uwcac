@@ -23,7 +23,11 @@ def render_html(date):
     with open("cycles/cycles.json") as file:
         cycles = json.load(file)
 
-    cycle_info = [cycles[date_iso], cycles[date[1].isoformat()]]
+    next_iso = date[1].isoformat()
+    cycle_info = [
+        cycles[date_iso],
+        cycles.get(next_iso, {"iso": next_iso, "weekday_str": date[1].strftime("%A")}),
+    ]
     print("Processed cycle information...", file=sys.stderr)
 
     # Inspirations
